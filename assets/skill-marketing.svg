@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img"><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10182b"/><stop offset="1" stop-color="#172e40"/></linearGradient>
+<linearGradient id="panel" x2="1" y2="1"><stop stop-color="#b68aff" stop-opacity=".35"/><stop offset="1" stop-color="#18243a"/></linearGradient>
+<linearGradient id="edge" x2="1" y2="1"><stop stop-color="#b68aff"/><stop offset="1" stop-color="#ffac75"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#b68aff" stop-opacity=".24"/><stop offset="1" stop-color="#b68aff" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b9d8ff" opacity=".19"/></pattern>
+</defs><rect width="400" height="220" rx="18" fill="url(#bg)"/><rect width="400" height="220" rx="18" fill="url(#dots)"/><ellipse cx="200" cy="108" rx="175" ry="108" fill="url(#halo)"/><g fill="none" stroke="#9eb9de" opacity=".18"><path d="M45 164L200 210 355 164 200 122Z M76 155l154 46 M107 146l154 46 M138 138l154 45 M169 130l154 44 M76 173l154-43 M107 182l154-44 M138 192l154-45 M169 201l154-45"/></g>
+<g stroke-linejoin="round">
+<path d="M100 50l183-13 14 112-184 16Z" fill="#10192c" stroke="url(#edge)" stroke-width="2.5"/>
+<path d="M111 60l162-12 11 91-163 15Z" fill="url(#panel)" stroke="#9987bc" stroke-width="1.3"/>
+<g stroke="#b6a1e0" opacity=".28"><path d="M126 79l142-11 M129 96l142-12 M131 114l142-13 M133 132l142-14"/></g>
+<g fill="url(#edge)" stroke="#d8c1ff" stroke-width=".8"><path d="M139 122l13-1 3 14-13 1Z M162 108l13-1 4 26-13 1Z M186 95l13-1 4 37-13 1Z M211 76l13-1 6 54-14 1Z M236 60l13-1 8 67-15 2Z"/></g>
+<path d="M137 111l34-17 22 1 46-35 18-2" fill="none" stroke="#ffe0a0" stroke-width="3" stroke-linecap="round"/>
+<path d="M249 53l10 5-8 7" fill="none" stroke="#ffe0a0" stroke-width="3"/>
+<path d="M113 165l184-16 24 13-185 17Z" fill="#35264d" stroke="#ad89d8"/>
+<path d="M136 179l185-17v6l-185 18-23-16v-5Z" fill="#231e39" stroke="#8a70b0"/>
+</g></svg>

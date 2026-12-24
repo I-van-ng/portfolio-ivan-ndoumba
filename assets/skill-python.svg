@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img"><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10182b"/><stop offset="1" stop-color="#172e40"/></linearGradient>
+<linearGradient id="panel" x2="1" y2="1"><stop stop-color="#62b8ff" stop-opacity=".35"/><stop offset="1" stop-color="#18243a"/></linearGradient>
+<linearGradient id="edge" x2="1" y2="1"><stop stop-color="#62b8ff"/><stop offset="1" stop-color="#51e3b0"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#62b8ff" stop-opacity=".24"/><stop offset="1" stop-color="#62b8ff" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b9d8ff" opacity=".19"/></pattern>
+</defs><rect width="400" height="220" rx="18" fill="url(#bg)"/><rect width="400" height="220" rx="18" fill="url(#dots)"/><ellipse cx="200" cy="108" rx="175" ry="108" fill="url(#halo)"/><g fill="none" stroke="#9eb9de" opacity=".18"><path d="M45 164L200 210 355 164 200 122Z M76 155l154 46 M107 146l154 46 M138 138l154 45 M169 130l154 44 M76 173l154-43 M107 182l154-44 M138 192l154-45 M169 201l154-45"/></g>
+<g stroke-linejoin="round">
+<path d="M130 61l66-35 72 37-69 38Z" fill="url(#panel)" stroke="url(#edge)" stroke-width="2.3"/>
+<path d="M130 61v67l69 39v-66Z" fill="#192d46" stroke="#6195d0" stroke-width="2"/>
+<path d="M199 101l69-38v66l-69 38Z" fill="#13223a" stroke="#6289c3" stroke-width="2"/>
+<path d="M143 81l43 24m-43-11 43 24m-43-11 30 17" stroke="#6db5ff" stroke-width="3" stroke-linecap="round"/>
+<g fill="none" stroke="#7bdfd5" stroke-width="2.5"><path d="M213 114l40-22m-40 34 40-22m-40 34 25-14"/></g>
+<path d="M163 56l33-17 36 18-34 19Z" fill="#18354d" stroke="#8bc8ff"/>
+<path d="M181 55l15-8 19 9-15 8Z" fill="url(#edge)"/>
+<g fill="none" stroke="#8ae7dd" stroke-width="2"><path d="M101 87l-14-8-18 9 15 9Z M84 97v19l17-10V87 M69 88v19l15 9"/><path d="M278 116l14-8 18 9-15 9Z M295 126v19l15-9v-19 M278 116v20l17 9"/></g>
+<g stroke="#6fa9e8" stroke-width="1.6" stroke-dasharray="4 4" fill="none"><path d="M101 98l29 16 M268 123l12 6 M196 26V14"/></g>
+<circle cx="196" cy="13" r="3" fill="#a8f5e1"/>
+</g></svg>

@@ -2066,3 +2066,38 @@ body.presentation-mode {
   .hero-visual.reveal, .hero-copy.reveal { transition: none; }
   .hero-visual.reveal { opacity: 1; transform: none; }
 }
+
+/* Illustrated skills */
+.skill-visual-card {
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+}
+.skill-illustration {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 400 / 220;
+  object-fit: cover;
+}
+.skill-visual-content {
+  padding: 1.1rem 1.3rem 1.25rem;
+}
+.skill-visual-content h3 {
+  font-size: 1.2rem;
+}
+.skill-details {
+  margin-top: .45rem;
+  color: var(--text-secondary);
+  font-size: .85rem;
+}
+.skill-details summary {
+  cursor: pointer;
+  width: fit-content;
+}
+.skill-details summary:hover {
+  color: var(--text);
+}
+.skill-details .skill-list {
+  margin-top: .8rem;
+}

@@ -19,7 +19,7 @@
       "nav.projects": "Projets",
       "nav.contact": "Contact",
       "hero.subtitle":
-        "Développeur Web et Mobile, passionné d'Intelligence Artificielle et d'Innovation Numérique. Titulaire d'une Licence professionnelle en Génie logiciel (Université Numérique du Gabon).",
+        "Développeur web et mobile, passionné par l’intelligence artificielle.",
       "hero.ctaCerts": "Voir mes certifications",
       "hero.ctaContact": "Me contacter",
       "hero.m1v": "Licence Pro",
@@ -27,15 +27,15 @@
       "hero.m2v": "3 Certifs",
       "hero.m2": "Harvard · HackerRank · HubSpot",
       "hero.m3v": "Web et Mobile",
-      "hero.m3": "IA et Innovation numérique",
+      "hero.m3": "IA",
       "hero.verified": "Profil certifié 2026",
-      "hero.roleTag": "Web et Mobile · IA · Génie logiciel",
+      "hero.roleTag": "Web · Mobile · IA",
       "about.eyebrow": "À propos",
       "about.title": "Rigueur technique et vision produit.",
       "about.statement":
         "Concevoir des expériences digitales modernes, utiles et adaptées aux besoins réels.",
       "about.body":
-        "Je suis Ndoumba Nguia Ivan, développeur web et mobile passionné par les technologies numériques, l'intelligence artificielle et la création de solutions innovantes. Diplômé d'une Licence professionnelle en Génie logiciel de l'Université Numérique du Gabon, j'allie socle académique, certifications internationales (Harvard CS50P, HackerRank, HubSpot) et sens de l'impact pour contribuer activement à la transformation numérique du Gabon.",
+        "Titulaire d’une licence professionnelle en génie logiciel à l’Université Numérique du Gabon.",
       "about.p1Title": "Web, Mobile et Génie logiciel",
       "about.p1Desc": "Licence professionnelle en Génie logiciel (Université Numérique du Gabon) et certification HackerRank Software Engineer.",
       "about.p2Title": "Python et Intelligence Artificielle",
@@ -45,7 +45,7 @@
       "certs.eyebrow": "Preuves vérifiables",
       "certs.title": "Certifications",
       "certs.lead":
-        "Cliquez sur un certificat pour l'ouvrir en plein écran, copier son identifiant officiel ou télécharger l'original.",
+        "",
       "certs.preview": "Aperçu",
       "certs.zoom": "Agrandir",
       "certs.copyId": "Copier l'ID",
@@ -60,11 +60,11 @@
       "skills.eyebrow": "Savoir-faire",
       "skills.title": "Compétences clés",
       "skills.lead":
-        "Des domaines directement adossés aux évaluations pratiques et certifications obtenues.",
+        "",
       "projects.eyebrow": "Réalisations",
       "projects.title": "Projets sélectionnés",
       "projects.lead":
-        "Applications web et web-mobiles déployées en ligne pour répondre à des besoins concrets au Gabon.",
+        "",
       "projects.note": "Projets en production",
       "projects.templateBadge": "À personnaliser",
       "projects.liveBadge": "En ligne",
@@ -74,9 +74,9 @@
       "projects.repo": "Code source",
       "projects.live": "Visiter le site ↗",
       "contact.eyebrow": "Contact",
-      "contact.title": "Construisons quelque chose d'utile.",
+      "contact.title": "Contactez-moi",
       "contact.lead":
-        "Une opportunité en ingénierie logicielle, un besoin Python ou un projet d'acquisition ? Envoyez un message direct.",
+        "Une idée de projet ou une opportunité ? Envoyez-moi un message.",
       "contact.unset": "À renseigner dans config.js",
       "contact.locationLabel": "Disponibilité",
       "contact.emailLabel": "E-mail principal",
@@ -108,23 +108,23 @@
       "nav.projects": "Projects",
       "nav.contact": "Contact",
       "hero.subtitle":
-        "Web et Mobile Developer, passionate about Artificial Intelligence and Digital Innovation. Holding a Professional Bachelor's degree in Software Engineering (Digital University of Gabon).",
+        "Web and mobile developer with an interest in artificial intelligence.",
       "hero.ctaCerts": "View certifications",
       "hero.ctaContact": "Get in touch",
       "hero.m1v": "B.Sc. Pro",
       "hero.m1": "Software Eng. · UNG",
       "hero.m2v": "3 Certs",
       "hero.m2": "Harvard · HackerRank · HubSpot",
-      "hero.m3v": "Web et Mobile",
-      "hero.m3": "AI et Digital Innovation",
+      "hero.m3v": "Web & Mobile",
+      "hero.m3": "AI",
       "hero.verified": "Certified profile 2026",
-      "hero.roleTag": "Web et Mobile · AI · Software Eng.",
+      "hero.roleTag": "Web · Mobile · AI",
       "about.eyebrow": "About",
       "about.title": "Technical rigor et product vision.",
       "about.statement":
         "Designing modern, useful digital experiences tailored to real-world needs.",
       "about.body":
-        "I am Ndoumba Nguia Ivan, a web and mobile developer passionate about digital technologies, artificial intelligence, and building innovative solutions. Holding a Professional Bachelor's degree in Software Engineering from the Digital University of Gabon, I combine academic rigor, global certifications (Harvard CS50P, HackerRank, HubSpot), and product focus to contribute to Gabon's digital transformation.",
+        "I hold a professional bachelor’s degree in software engineering from the Digital University of Gabon.",
       "about.p1Title": "Web, Mobile et Software Eng.",
       "about.p1Desc": "Professional Bachelor's in Software Engineering (Digital University of Gabon) and HackerRank Software Engineer certified.",
       "about.p2Title": "Python et Artificial Intelligence",
@@ -134,7 +134,7 @@
       "certs.eyebrow": "Verified credentials",
       "certs.title": "Certifications",
       "certs.lead":
-        "Click any certificate to inspect it full screen, copy its official credential ID, or download the original file.",
+        "",
       "certs.preview": "Preview",
       "certs.zoom": "Expand",
       "certs.copyId": "Copy ID",
@@ -149,11 +149,11 @@
       "skills.eyebrow": "Expertise",
       "skills.title": "Core Skills",
       "skills.lead":
-        "Capabilities directly backed by hands-on assessments and verified certifications.",
+        "",
       "projects.eyebrow": "Selected Work",
       "projects.title": "Featured Projects",
       "projects.lead":
-        "Production web and mobile-first applications built to address real-world needs in Gabon.",
+        "",
       "projects.note": "Live deployments",
       "projects.templateBadge": "Template",
       "projects.liveBadge": "Live",
@@ -163,9 +163,9 @@
       "projects.repo": "Source code",
       "projects.live": "Visit site ↗",
       "contact.eyebrow": "Contact",
-      "contact.title": "Let's build something useful.",
+      "contact.title": "Get in touch",
       "contact.lead":
-        "A software engineering opportunity, a Python build, or an acquisition project? Send a direct note.",
+        "Have a project or opportunity? Send me a message.",
       "contact.unset": "Set in config.js",
       "contact.locationLabel": "Availability",
       "contact.emailLabel": "Primary Email",
@@ -362,25 +362,25 @@
   function renderSkills() {
     const grid = el("skills-grid");
     const list = CFG.skills.filter((s) => state.skillFilter === "all" || s.category === state.skillFilter);
-
-    grid.innerHTML = list
-      .map(
-        (group) => `
-          <article class="skill-card">
-            <div class="skill-card-head">
-              <h3>${escapeHtml(pick(group.title))}</h3>
-              <span class="skill-count">0${group.items.length}</span>
-            </div>
-            <p>${escapeHtml(pick(group.description))}</p>
-            <div class="skill-list">
-              ${group.items.map((item) => `<span class="skill-pill">${escapeHtml(item)}</span>`).join("")}
-            </div>
-          </article>
-        `
-      )
-      .join("");
+    const visuals = {
+      engineering: { image: "assets/skill-web.svg", title: { fr: "Web & Mobile", en: "Web & Mobile" } },
+      python: { image: "assets/skill-python.svg", title: { fr: "Python & IA", en: "Python & AI" } },
+      marketing: { image: "assets/skill-marketing.svg", title: { fr: "Marketing digital", en: "Digital Marketing" } }
+    };
+    grid.innerHTML = list.map((group) => {
+      const visual = visuals[group.category];
+      return `<article class="skill-card skill-visual-card">
+        ${visual ? `<img class="skill-illustration" src="${visual.image}" alt="" width="400" height="220" />` : ""}
+        <div class="skill-visual-content">
+          <h3>${escapeHtml(pick(visual ? visual.title : group.title))}</h3>
+          <details class="skill-details">
+            <summary>${state.lang === "fr" ? "Voir les compétences" : "View skills"}</summary>
+            <div class="skill-list">${group.items.map((item) => `<span class="skill-pill">${escapeHtml(item)}</span>`).join("")}</div>
+          </details>
+        </div>
+      </article>`;
+    }).join("");
   }
-
   function renderProjects() {
     const grid = el("projects-grid");
     const glyphMap = {
