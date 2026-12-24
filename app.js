@@ -35,7 +35,7 @@
       "about.statement":
         "Concevoir des expériences digitales modernes, utiles et adaptées aux besoins réels.",
       "about.body":
-        "Titulaire d’une licence professionnelle en génie logiciel à l’Université Numérique du Gabon.",
+        "Je suis Ndoumba Nguia Ivan, développeur web et mobile passionné par les technologies numériques, l'intelligence artificielle et la création de solutions innovantes. Diplômé d'une Licence professionnelle en Génie logiciel de l'Université Numérique du Gabon, j'allie socle académique, certifications internationales (Harvard CS50P, HackerRank, HubSpot) et sens de l'impact pour contribuer activement à la transformation numérique du Gabon.",
       "about.p1Title": "Web, Mobile et Génie logiciel",
       "about.p1Desc": "Licence professionnelle en Génie logiciel (Université Numérique du Gabon) et certification HackerRank Software Engineer.",
       "about.p2Title": "Python et Intelligence Artificielle",
@@ -124,7 +124,7 @@
       "about.statement":
         "Designing modern, useful digital experiences tailored to real-world needs.",
       "about.body":
-        "I hold a professional bachelor’s degree in software engineering from the Digital University of Gabon.",
+        "I am Ndoumba Nguia Ivan, a web and mobile developer passionate about digital technologies, artificial intelligence, and building innovative solutions. Holding a Professional Bachelor's degree in Software Engineering from the Digital University of Gabon, I combine academic rigor, global certifications (Harvard CS50P, HackerRank, HubSpot), and product focus to contribute to Gabon's digital transformation.",
       "about.p1Title": "Web, Mobile et Software Eng.",
       "about.p1Desc": "Professional Bachelor's in Software Engineering (Digital University of Gabon) and HackerRank Software Engineer certified.",
       "about.p2Title": "Python et Artificial Intelligence",
