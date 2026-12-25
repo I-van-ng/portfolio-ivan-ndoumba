@@ -2101,3 +2101,10 @@ body.presentation-mode {
 .skill-details .skill-list {
   margin-top: .8rem;
 }
+/* Keep contact details readable on narrow screens. */
+.contact-link-value {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: anywhere;
+}

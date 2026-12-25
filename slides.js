@@ -69,6 +69,7 @@
     if (index < 0 || index >= slides.length) return;
     if (index !== active) slides[active].element.hidden = true;
     active = index;
+    if (slides[active].id === "contact") playing = false;
     const section = slides[active].element;
     section.hidden = false;
     section.scrollTop = 0;
